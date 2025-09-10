@@ -1,0 +1,439 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+}
+
+.job-domain-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+.job-domain-card:hover,
+.job-domain-card.active {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.progress-bar {
+    transition: width 1s ease-in-out;
+}
+
+.skill-tag {
+    transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+    transform: scale(1.05);
+}
+
+#dropZone.dragover {
+    border-color: #2563eb;
+    background-color: #dbeafe;
+}
+
+.floating-btn {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.header-blur {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.card-shadow {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #2563eb;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover:after {
+    width: 100%;
+}
+
+.cta-button {
+    background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%);
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+.fade {
+    transition: opacity 0.5s ease;
+    opacity: 0;
+}
+.fade-active {
+    opacity: 1;
+}
+/* Advanced Animation Styles */
+.advanced-fade-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.animation-title {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.controls-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #3498db;
+    color: white;
+    padding: 0.75rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: background 0.3s;
+}
+
+.controls-toggle:hover {
+    background: #2980b9;
+}
+
+.toggle-arrow {
+    margin-left: 0.5rem;
+    transition: transform 0.3s;
+}
+
+.toggle-arrow.open {
+    transform: rotate(180deg);
+}
+
+.controls-panel {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.control-group {
+    margin-bottom: 1.2rem;
+}
+
+.control-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.control-select, .control-slider {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+}
+
+.radio-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.animation-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.toggle-button, .auto-toggle-button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.toggle-button {
+    background: #2ecc71;
+    color: white;
+}
+
+.toggle-button:hover, .toggle-button.active {
+    background: #27ae60;
+}
+
+.auto-toggle-button {
+    background: #e74c3c;
+    color: white;
+}
+
+.auto-toggle-button:hover {
+    background: #c0392b;
+}
+
+.animated-content {
+    margin-bottom: 2rem;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.content-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.animation-preview {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem 0;
+}
+
+.preview-object {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    border-radius: 50%;
+}
+
+.animation-info {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.animation-info h4 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.info-value {
+    font-weight: 600;
+    color: #3498db;
+}
+
+/* Animation Definitions */
+@keyframes fadeIn {
+    from { opacity: 0; visibility: hidden; }
+    to { opacity: 1; visibility: visible; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; visibility: visible; }
+    to { opacity: 0; visibility: hidden; }
+}
+
+@keyframes slideIn {
+    from { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: translateY(50px); 
+    }
+    to { 
+        opacity: 1; 
+        visibility: visible;
+        transform: translateY(0); 
+    }
+}
+
+@keyframes slideOut {
+    from { 
+        opacity: 1; 
+        visibility: visible;
+        transform: translateY(0); 
+    }
+    to { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: translateY(50px); 
+    }
+}
+
+@keyframes zoomIn {
+    from { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: scale(0.5); 
+    }
+    to { 
+        opacity: 1; 
+        visibility: visible;
+        transform: scale(1); 
+    }
+}
+
+@keyframes zoomOut {
+    from { 
+        opacity: 1; 
+        visibility: visible;
+        transform: scale(1); 
+    }
+    to { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: scale(0.5); 
+    }
+}
+
+@keyframes bounceIn {
+    0% { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: scale(0.3); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scale(1.05); 
+    }
+    70% { 
+        transform: scale(0.9); 
+    }
+    100% { 
+        opacity: 1; 
+        visibility: visible;
+        transform: scale(1); 
+    }
+}
+
+@keyframes bounceOut {
+    0% { 
+        opacity: 1; 
+        visibility: visible;
+        transform: scale(1); 
+    }
+    20% { 
+        transform: scale(1.05); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scale(0.9); 
+    }
+    100% { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: scale(0.3); 
+    }
+}
+
+@keyframes flipIn {
+    from { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: perspective(400px) rotate3d(1, 0, 0, 90deg);
+    }
+    to { 
+        opacity: 1; 
+        visibility: visible;
+        transform: perspective(400px);
+    }
+}
+
+@keyframes flipOut {
+    from { 
+        opacity: 1; 
+        visibility: visible;
+        transform: perspective(400px);
+    }
+    to { 
+        opacity: 0; 
+        visibility: hidden;
+        transform: perspective(400px) rotate3d(1, 0, 0, 90deg);
+    }
+}
+
+.fade-in {
+    animation-name: fadeIn;
+    animation-fill-mode: forwards;
+}
+
+.fade-out {
+    animation-name: fadeOut;
+    animation-fill-mode: forwards;
+}
+
+.slide-in {
+    animation-name: slideIn;
+    animation-fill-mode: forwards;
+}
+
+.slide-out {
+    animation-name: slideOut;
+    animation-fill-mode: forwards;
+}
+
+.zoom-in {
+    animation-name: zoomIn;
+    animation-fill-mode: forwards;
+}
+
+.zoom-out {
+    animation-name: zoomOut;
+    animation-fill-mode: forwards;
+}
+
+.bounce-in {
+    animation-name: bounceIn;
+    animation-fill-mode: forwards;
+}
+
+.bounce-out {
+    animation-name: bounceOut;
+    animation-fill-mode: forwards;
+}
+
+.flip-in {
+    animation-name: flipIn;
+    animation-fill-mode: forwards;
+    backface-visibility: visible !important;
+}
+
+.flip-out {
+    animation-name: flipOut;
+    animation-fill-mode: forwards;
+    backface-visibility: visible !important;
+}
